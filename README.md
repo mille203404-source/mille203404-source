@@ -7,7 +7,7 @@ A read me about about well me, to get to know me a bit better :)
 ![Electrical Engineer](https://img.shields.io/badge/⚡_ELECTRICAL_ENGINEER-FFB300?style=for-the-badge&logoColor=black)
 ![Ladder Diagram](https://img.shields.io/badge/LADDER_DIAGRAM-ONLY-009999?style=for-the-badge&logo=siemens&logoColor=white)
 ![TIA Portal](https://img.shields.io/badge/TIA_PORTAL-SURVIVOR-E63946?style=for-the-badge&logo=siemens&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=java script&logoColor=black)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=java script&logoColor=black)](https://img.shields.io/badge/logo-javascript-blue?logo=javascript)
 ![Python](https://img.shields.io/badge/PYTHON-LEARNING-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ## About Me
 
